@@ -1,0 +1,111 @@
+/* Reset e estilos globais */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Variáveis de tema - Claro (padrão) */
+:root,
+[data-theme="light"] {
+  /* Cores de fundo - tons creme/bege suaves */
+  --bg-primary: #faf8f5;
+  --bg-card: #fffefb;
+  --bg-card-hover: #f5f3f0;
+
+  /* Cores de texto - menos contrastantes */
+  --text-primary: #2d3748;
+  --text-secondary: #5a6578;
+  --text-muted: #8795a8;
+
+  /* Cores de borda */
+  --border-color: #e8e4df;
+  --border-hover: #6366f1;
+
+  /* Cores de destaque */
+  --accent-primary: #6366f1;
+  --accent-success: #10b981;
+
+  /* Badges */
+  --badge-available-bg: #d1fae5;
+  --badge-available-text: #065f46;
+  --badge-soon-bg: #f0ebe5;
+  --badge-soon-text: #6b7280;
+
+  /* Botão de tema */
+  --theme-toggle-bg: #312e81;
+  --theme-toggle-text: #fef3c7;
+  --theme-toggle-border: #4338ca;
+
+  /* Sombras */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 4px 12px rgba(99, 102, 241, 0.15);
+
+  /* Fontes */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tema Escuro */
+[data-theme="dark"] {
+  /* Cores de fundo */
+  --bg-primary: #0f172a;
+  --bg-card: #1e293b;
+  --bg-card-hover: #334155;
+
+  /* Cores de texto */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Cores de borda */
+  --border-color: #334155;
+  --border-hover: #60a5fa;
+
+  /* Cores de destaque */
+  --accent-primary: #60a5fa;
+  --accent-success: #4ade80;
+
+  /* Badges */
+  --badge-available-bg: #166534;
+  --badge-available-text: #bbf7d0;
+  --badge-soon-bg: #334155;
+  --badge-soon-text: #94a3b8;
+
+  /* Botão de tema */
+  --theme-toggle-bg: #fef3c7;
+  --theme-toggle-text: #92400e;
+  --theme-toggle-border: #fbbf24;
+
+  /* Sombras */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 4px 12px rgba(96, 165, 250, 0.2);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
